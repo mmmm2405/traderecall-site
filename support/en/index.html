@@ -28,8 +28,9 @@
     <p>Only on your device. It is never sent to a server. This means <strong>your data is erased if you switch phones or delete the app</strong>, so please make backups.</p></details>
   <details class="card"><summary>How do I make a backup?</summary>
     <p>Go to Settings &gt; Data &gt; Backup and tap "Export". The file size and free space on your phone are shown first. Your records and images are then saved in one file (.zip); choose where to save it (Files, iCloud Drive, etc.). Please stay on the screen until it finishes.</p>
+    <p>After the save screen closes, the app asks "Did you save the backup?". Tap "Saved" to set today as your last backup date.</p>
     <p>On a new device, open the same screen and tap "Import" to select that file. Importing replaces your current data with the contents of the backup.</p>
-    <p class="meta">Tapping a .zip in the Files app may unzip it into a folder; when importing, choose the .zip file itself. Backups made with version 1.1.0 or earlier (.json) can also be imported. Backups made with version 1.1.1 or later cannot be imported into version 1.1.0 or earlier.</p></details>
+    <p class="meta">Tapping a .zip in the Files app may unzip it into a folder; when importing, choose the .zip file itself. Backups made with version 1.1.0 or earlier (.json) can also be imported. Backups made with version 1.1.1 or later cannot be imported into version 1.1.0 or earlier. Backups made with version 1.2.1 or later cannot be imported into version 1.2.0 or earlier.</p></details>
   <details class="card"><summary>How do I import trades from a CSV?</summary>
     <p>You can import a trade history CSV exported from your broker or trading platform (MT5, etc.). Tap the import icon at the top right of the calendar and choose a file.</p>
     <p>For a new type of CSV, choose which column is the date, P/L, and so on (set commission or swap columns to "Add to P/L" to save the net amount). Your setup is saved, and CSVs with the same layout are imported automatically next time. If times are off, adjust "Time offset". The text encoding (UTF-8, Shift_JIS, UTF-16, etc.) is detected automatically.</p>
@@ -40,11 +41,17 @@
   <details class="card"><summary>How do I hide my amounts?</summary>
     <p>Tap the eye icon at the top right of the calendar to hide amounts as "****".</p></details>
   <details class="card"><summary>How do I add or remove products (such as USD/JPY)?</summary>
-    <p>Go to Settings &gt; Products. Deleting a product does not delete past trades; they appear as "Not set" (gray) in the graph.</p></details>
+    <p>You can add one right where you choose a product in the entry form. Go to Settings &gt; Products. Deleting a product does not delete past trades; they appear as "Not set" (gray) in the graph.</p></details>
+  <details class="card"><summary>How do I record several trades with the same reason?</summary>
+    <p>Open a record and tap "Copy" at the top right. It starts a new record with everything except the P/L and images. You can change the date too.</p></details>
+  <details class="card"><summary>I entered the wrong date</summary>
+    <p>Open the record, tap "Edit", and change "Date" at the top.</p></details>
+  <details class="card"><summary>What does "Incomplete" mean?</summary>
+    <p>It marks records saved with "Done" unchecked, so you can find the ones you want to finish later. Incomplete records are included in your profit/loss totals, but not in your trader level.</p></details>
   <details class="card"><summary>What are the Rules tab and trader levels?</summary>
     <p>In the Rules tab you can write your own trading rules. On each trade, you choose how well you followed them (five choices from 0-20% to 80-100%). Your trader level (Lv.1 to Lv.5) is based on the average of your last 100 rated trades; at least 10 rated trades are needed. The Graph tab (All together) shows your profit/loss for each level.</p></details>
   <details class="card"><summary>Why does the app show ads?</summary>
-    <p>TradeRecall is free and shows ads on some screens (Calendar, Graph and Settings). The first time ads are shown, iOS asks whether you allow tracking. If you choose "Ask App Not to Track", you will see non-personalized ads. You can change this in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. See the <a href="../../privacy/en/">Privacy Policy</a> for details.</p></details>
+    <p>TradeRecall is free and shows ads on some screens (Calendar, Graph and Settings). Ads appear once you have 10 records. The first time ads are shown, iOS asks whether you allow tracking. If you choose "Ask App Not to Track", you will see non-personalized ads. You can change this in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. See the <a href="../../privacy/en/">Privacy Policy</a> for details.</p></details>
   <details class="card"><summary>How do I see daily profit/loss for a month?</summary>
     <p>In the Graph tab, choose "Daily" and pick a month. Each day's profit/loss (bars) and the running total from the start of the month (line) are shown. Tap a day to see the amounts.</p></details>
   <details class="card"><summary>Images are large / I want to keep full quality</summary>
